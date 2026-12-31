@@ -65,6 +65,10 @@ def build(work, output):
     tool = cross if shutil.which(cross + "gcc") else ""
     if subprocess.check_output([tool + "gcc", "-dumpmachine"]).strip() != b"x86_64-w64-mingw32":
         raise RuntimeError("Windows x64 OCR requires an x86_64-w64-mingw32 toolchain")
+    # MSYS2 UCRT64 can ship prefixed gcc alongside an unprefixed objdump.
+    objdump = shutil.which(cross + "objdump") or shutil.which("objdump")
+    if not objdump:
+        raise RuntimeError("Windows OCR needs MinGW-w64 binutils (objdump) on PATH")
     prefix = (work / "prefix").as_posix()
     options = [
         "CMAKE_SYSTEM_NAME=Windows", "CMAKE_SYSTEM_PROCESSOR=x86_64",
@@ -91,7 +95,7 @@ def build(work, output):
         shutil.copyfile(src / license_file, output / "licenses" / f"{name}-{tag}.txt")
 
     exe = work / "build/tesseract/bin/tesseract.exe"
-    imports = subprocess.check_output([tool + "objdump", "-p", exe], text=True, errors="replace",
+    imports = subprocess.check_output([objdump, "-p", exe], text=True, errors="replace",
                                       env={**os.environ, "LC_ALL": "C"})
     dlls = re.findall(r"DLL Name:\s+(\S+)", imports.lower(), re.IGNORECASE)
     if "kernel32.dll" not in dlls or any(not d.startswith("api-ms-win-") and d not in
