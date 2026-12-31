@@ -1,0 +1,13 @@
+{
+  "identifier": "preview",
+  "description": "Preview window title, sizing and unsaved changes confirmation",
+  "windows": ["preview"],
+  "permissions": [
+    "dialog:allow-message",
+    "core:window:allow-set-title",
+    "core:window:allow-set-position",
+    "core:window:allow-set-size",
+    "core:window:allow-set-min-size",
+    "core:window:allow-destroy"
+  ]
+}

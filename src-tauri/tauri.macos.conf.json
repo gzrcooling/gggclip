@@ -1,0 +1,17 @@
+{
+  "app": {
+    "windows": [{
+      "label": "main",
+      "title": "GGGclip",
+      "visible": false,
+      "focus": false,
+      "width": 564,
+      "height": 660,
+      "minWidth": 360,
+      "minHeight": 654,
+      "titleBarStyle": "Overlay",
+      "acceptFirstMouse": true,
+      "hiddenTitle": true
+    }]
+  }
+}

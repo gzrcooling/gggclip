@@ -1,0 +1,147 @@
+.settings-dialog > .dialog-body { padding: 0; overflow: hidden; }
+.settings-form { display: flex; flex-direction: column; height: 100%; font-size: 13px; line-height: 16px; }
+.settings-head {
+  flex: none; display: flex; align-items: center; gap: 6px; padding: 8px;
+  background: var(--paper); border-bottom: 1px solid var(--line);
+}
+.settings-tabs { display: flex; flex: 1; min-width: 0; gap: 4px; }
+.settings-tabs button {
+  flex: 1; display: flex; justify-content: center; align-items: center; gap: 8px;
+  min-width: 0; min-height: 32px; padding: 0 3px; border: 0; border-radius: 7px;
+  background: transparent; color: var(--muted); font-size: 12px; white-space: nowrap;
+}
+.settings-tabs button:hover { background: var(--field); }
+.settings-tabs button[aria-selected=true], .settings-tabs button:active {
+  background: var(--active); color: var(--accent); font-weight: 600;
+}
+.settings-tabs svg { width: 14px; height: 14px; }
+.settings-scroll { flex: 1; overflow: auto; min-height: 0; scroll-padding: 14px; overscroll-behavior: contain; }
+.settings-pane {
+  display: grid; grid-template-columns: minmax(0,1fr); gap: 10px;
+  width: 100%; max-width: 650px; margin-inline: auto; padding: 14px;
+}
+.settings-section, .port-options {
+  display: flex; flex-direction: column; align-items: stretch; gap: 9px; min-width: 0;
+}
+.settings-section {
+  padding: 12px; border-radius: 12px;
+  background: var(--paper); box-shadow: inset 0 0 0 1px var(--line);
+}
+.settings-section h3 { display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 16px; font-weight: 650; }
+.settings-section h3 svg {
+  color: var(--accent); height: 26px; width: 26px; padding: 6px;
+  background: var(--active); border-radius: 7px; stroke-width: 1.9;
+}
+.settings-help { position: relative; }
+#settings-help {
+  display: grid; place-items: center; width: 28px; height: 28px;
+  border: 0; border-radius: 7px; color: var(--muted); background: transparent;
+}
+#settings-help svg { width: 15px; height: 15px; }
+#settings-help:hover, #settings-help[aria-expanded=true] { color: var(--accent); background: var(--field); }
+#help-actions {
+  position: absolute; z-index: 5; top: calc(100% + 5px); right: 0;
+  background: var(--paper); border: 1px solid var(--menu-border); border-radius: 10px;
+  padding: 4px; box-shadow: var(--shadow); width: max-content; min-width: 145px;
+}
+#help-actions .button {
+  display: flex; width: 100%; min-height: 31px; justify-content: flex-start;
+  gap: 8px; color: var(--ink); background: transparent;
+}
+#help-actions .button svg { color: var(--muted); }
+#help-actions hr { margin: 4px 8px; border: 0; border-top: 1px solid var(--line); }
+#help-actions .button:hover, #help-actions .button:focus-visible { background: var(--field); }
+@media (max-width: 490px) { .settings-tabs button { gap: 4px; } }
+@media (max-width: 425px) { .settings-tabs svg { display: none; } }
+.settings-section p.muted, .model-field, .credential-recovery { color: var(--muted); font-size: 10.5px; line-height: 13px; overflow-wrap: anywhere; }
+.settings-section .button-row { margin: 0; }
+.settings-section > .button, .port-options > .button { align-self: flex-start; }
+.setting-row, .toggle-row, .shortcut-row, .port-field {
+  display: flex; gap: 12px; align-items: center; justify-content: space-between; min-height: 28px;
+}
+.setting-row input { width: min(60%, 165px); }
+.setting-row input[type=number] { width: 90px; font-variant-numeric: tabular-nums; }
+.setting-row input:not([type=checkbox]) { text-align: right; }
+.model-field { display: flex; flex-direction: column; gap: 4px; }
+.model-field > input { width: 100%; }
+#model-http-warning {
+  color: var(--warning-ink); background: var(--warning-bg); border-radius: 6px;
+  padding: 6px 8px; font-size: 11px; line-height: 15px;
+}
+.model-actions { justify-content: flex-end; }
+.credential-label, .credential-recovery { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+#credential-state { color: var(--accent); }
+#credential-state.unavailable { color: var(--warning-ink); }
+.credential-recovery { flex-wrap: wrap; }
+.credential-recovery p { flex: 1 1 170px; line-height: 15px; }
+.credential-recovery button { flex: none; }
+.shortcut-row, .shortcut-actions { gap: 9px; flex-wrap: wrap; }
+.shortcut-actions { display: flex; align-items: center; margin-left: auto; justify-content: flex-end; }
+.shortcut-warning { color: #ad5b00; border: 1.5px solid currentColor; border-radius: 50%; width: 15px; height: 15px; text-align: center; font: bold 11px/13px system-ui; }
+.settings-section #autostart-status.error, .settings-section #shortcut-note.shortcut-error { color: var(--danger); }
+.mouse-presets { display: flex; gap: 4px; align-self: flex-end; }
+.mouse-presets .button { min-height: 24px; padding: 3px 10px; font-size: 12px; font-weight: 500; }
+.shortcut-row output { font: 13px/16px ui-monospace, "SF Mono", monospace; }
+.shortcut-row .icon-button { color: var(--muted); width: 32px; min-height: 28px; }
+.shortcut-row svg { width: 14px; height: 14px; stroke-width: 2; }
+.shortcut-row button[aria-pressed=true], .mouse-presets button[aria-pressed=true] { color: var(--accent); background: var(--active); box-shadow: inset 0 0 0 1px var(--accent); }
+.network-details summary { cursor: pointer; display: flex; align-items: center; min-height: 24px; gap: 4px; }
+.network-details summary::-webkit-details-marker { display: none; }
+.network-details summary svg { width: 11px; height: 11px; stroke-width: 2.6; color: var(--faint); transform: rotate(-90deg); }
+.network-details[open] summary svg { transform: rotate(0); }
+.port-options { padding: 9px 0 0 15px; }
+.port-field { gap: 8px; }
+.port-field input { flex: 1; }
+#pref-network { overflow-wrap: anywhere; }
+
+.toggle-row {
+  position: relative; cursor: pointer; user-select: none; border-radius: 7px;
+  transition: background-color 110ms ease;
+}
+.toggle-row:hover { background: var(--field); }
+.toggle-row:active { background: var(--active); }
+.toggle-row:has(:disabled) { cursor: default; opacity: .5; background: transparent; }
+/* The native input owns focus, activation and form state. Its visible sibling
+   is identical in WebKit and WebView2 and has no platform checkbox chrome. */
+.toggle-row > input {
+  position: absolute; margin: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none;
+}
+.toggle-mark {
+  position: relative; flex: none; background: var(--field);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+  transition: background-color 140ms ease, box-shadow 140ms ease;
+}
+.toggle-row > input:focus-visible + .toggle-mark { outline: 2px solid var(--accent); outline-offset: 2px; }
+.switch-row > .toggle-mark {
+  order: 1; width: 34px; height: 20px; border-radius: 10px;
+}
+.switch-row > .toggle-mark::after {
+  content: ""; position: absolute; left: 3px; top: 3px; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--paper); box-shadow: inset 0 0 0 1px var(--line-strong);
+  transition: transform 150ms cubic-bezier(.2,.7,.25,1), background-color 140ms ease, box-shadow 140ms ease;
+}
+.switch-row > input:checked + .toggle-mark { background: var(--accent); box-shadow: none; }
+.switch-row > input:checked + .toggle-mark::after { transform: translateX(14px); background: var(--button-ink); box-shadow: none; }
+.card-settings { grid-template-columns: 190px minmax(0,1fr); align-items: start; }
+.card-controls { display: grid; gap: 10px; min-width: 0; }
+.check-list { display: grid; gap: 2px; }
+.check-row { justify-content: flex-start; min-height: 26px; padding: 0 4px; gap: 7px; }
+.check-row > span:last-child { letter-spacing: -.2px; }
+#pref-source ~ span:last-child { letter-spacing: -.35px; margin-right: -4px; }
+.check-row .toggle-mark { display: grid; place-items: center; width: 15px; height: 15px; border-radius: 4px; background: var(--canvas); }
+.check-row .toggle-mark svg { width: 12px; height: 12px; stroke-width: 2.8; opacity: 0; transition: opacity 100ms ease; }
+.check-row > input:checked + .toggle-mark { background: var(--active); color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.check-row > input:checked + .toggle-mark svg { opacity: 1; }
+#sample-cards { display: grid; gap: 9px; }
+#sample-cards .card { cursor: default; }
+.live-cards p.muted { line-height: 16px; margin-block: -1.5px; }
+@media (max-width: 459px) { .card-settings { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) {
+  .toggle-row, .toggle-mark, .switch-row .toggle-mark::after, .check-row .toggle-mark svg { transition: none; }
+}
+@media (forced-colors: active) {
+  .toggle-mark, .switch-row .toggle-mark::after { forced-color-adjust: none; background: Canvas; box-shadow: inset 0 0 0 1px ButtonText; }
+  .switch-row > input:checked + .toggle-mark { background: Highlight; }
+  .switch-row > input:checked + .toggle-mark::after { background: HighlightText; }
+  .check-row > input:checked + .toggle-mark { color: HighlightText; background: Highlight; }
+}

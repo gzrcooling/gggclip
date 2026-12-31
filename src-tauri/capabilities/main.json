@@ -1,0 +1,16 @@
+{
+  "identifier": "main",
+  "description": "Local clipboard history window",
+  "windows": [
+    "main",
+    "settings",
+    "sharing",
+    "preview"
+  ],
+  "permissions": [
+    "core:default",
+    "dialog:allow-open",
+    "dialog:allow-save",
+    "core:window:allow-start-dragging"
+  ]
+}

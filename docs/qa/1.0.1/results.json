@@ -1,0 +1,1405 @@
+{
+  "release": "1.0.1",
+  "commit": "8638c17",
+  "date": "2026-12-27",
+  "host": "Apple M1 Pro 32 GB, macOS 15.7.4 arm64",
+  "linuxEnvironment": "Debian 12 ARM64, 5 virtual CPUs, 5 GiB, Xvfb Openbox 1280x860, WebKitGTK 2.50.6, LC_ALL=C, WEBKIT_DISABLE_DMABUF_RENDERER=1",
+  "sha256": {
+    "GGGclip_1.0.1_aarch64.dmg": "43859a160773aba43bdf016b1e4f60b636794976de32493ef4a1f17aac7f0ed5",
+    "GGGclip_1.0.1_arm64.deb": "084737051fd7dc4110144ace5a331a17b401ca69c8a83b2e51838feea3e2c4c4",
+    "GGGclip_1.0.1_windows_x64.zip": "effd5e8fdbb77d89d0b767c9b83f6f06bfa5b82b5d9359ec9bffdda63ca36753",
+    "GGGclip_1.0.1_windows_x64_setup.exe": "4cedaf0657a7a73e460176886e91eaa3241807343d015f9fa1886cd0adfb38a4"
+  },
+  "macReleaseSqlite": {
+    "1000": {
+      "capture": {
+        "n": 1000,
+        "p50_ms": 0.229,
+        "p95_ms": 0.698,
+        "max_ms": 7.622
+      },
+      "dbBytes": 1712128,
+      "reopen": {
+        "n": 20,
+        "p50_ms": 0.595,
+        "p95_ms": 5.631,
+        "max_ms": 20.494
+      },
+      "first50": {
+        "n": 30,
+        "p50_ms": 0.101,
+        "p95_ms": 0.127,
+        "max_ms": 0.272
+      },
+      "last50": {
+        "n": 30,
+        "p50_ms": 0.121,
+        "p95_ms": 0.124,
+        "max_ms": 0.162
+      },
+      "refresh1000": {
+        "n": 30,
+        "p50_ms": 1.536,
+        "p95_ms": 1.79,
+        "max_ms": 1.874
+      },
+      "two_sources": {
+        "n": 30,
+        "p50_ms": 0.138,
+        "p95_ms": 0.148,
+        "max_ms": 0.325
+      },
+      "short_zh": {
+        "n": 30,
+        "p50_ms": 0.135,
+        "p95_ms": 0.147,
+        "max_ms": 0.29
+      },
+      "phrase_zh": {
+        "n": 30,
+        "p50_ms": 0.161,
+        "p95_ms": 0.171,
+        "max_ms": 0.275
+      },
+      "rare": {
+        "n": 30,
+        "p50_ms": 0.225,
+        "p95_ms": 0.234,
+        "max_ms": 0.331
+      },
+      "missing": {
+        "n": 30,
+        "p50_ms": 0.085,
+        "p95_ms": 0.09,
+        "max_ms": 0.104
+      },
+      "missing_one_zh": {
+        "n": 30,
+        "p50_ms": 0.52,
+        "p95_ms": 0.54,
+        "max_ms": 0.562
+      },
+      "missing_two_en": {
+        "n": 30,
+        "p50_ms": 0.519,
+        "p95_ms": 0.564,
+        "max_ms": 0.581
+      },
+      "sources": {
+        "n": 30,
+        "p50_ms": 0.293,
+        "p95_ms": 0.313,
+        "max_ms": 0.374
+      },
+      "index_progress": {
+        "n": 10,
+        "p50_ms": 0.433,
+        "p95_ms": 0.538,
+        "max_ms": 0.538
+      },
+      "export": {
+        "n": 3,
+        "p50_ms": 7.85,
+        "p95_ms": 8.123,
+        "max_ms": 8.123
+      },
+      "read20": {
+        "n": 30,
+        "p50_ms": 0.319,
+        "p95_ms": 0.403,
+        "max_ms": 0.419
+      },
+      "delete20": {
+        "n": 20,
+        "p50_ms": 0.915,
+        "p95_ms": 5.705,
+        "max_ms": 6.423
+      },
+      "import": {
+        "n": 3,
+        "p50_ms": 132.461,
+        "p95_ms": 132.557,
+        "max_ms": 132.557
+      }
+    },
+    "10000": {
+      "capture": {
+        "n": 9000,
+        "p50_ms": 0.233,
+        "p95_ms": 0.677,
+        "max_ms": 11.236
+      },
+      "dbBytes": 15720448,
+      "reopen": {
+        "n": 20,
+        "p50_ms": 0.502,
+        "p95_ms": 0.596,
+        "max_ms": 0.603
+      },
+      "first50": {
+        "n": 30,
+        "p50_ms": 0.106,
+        "p95_ms": 0.117,
+        "max_ms": 0.215
+      },
+      "last50": {
+        "n": 30,
+        "p50_ms": 0.342,
+        "p95_ms": 0.386,
+        "max_ms": 0.523
+      },
+      "refresh1000": {
+        "n": 30,
+        "p50_ms": 1.57,
+        "p95_ms": 1.976,
+        "max_ms": 2.158
+      },
+      "two_sources": {
+        "n": 30,
+        "p50_ms": 0.141,
+        "p95_ms": 0.15,
+        "max_ms": 0.208
+      },
+      "short_zh": {
+        "n": 30,
+        "p50_ms": 0.29,
+        "p95_ms": 0.381,
+        "max_ms": 0.424
+      },
+      "phrase_zh": {
+        "n": 30,
+        "p50_ms": 0.418,
+        "p95_ms": 0.541,
+        "max_ms": 0.809
+      },
+      "rare": {
+        "n": 30,
+        "p50_ms": 0.563,
+        "p95_ms": 0.68,
+        "max_ms": 0.729
+      },
+      "missing": {
+        "n": 30,
+        "p50_ms": 0.427,
+        "p95_ms": 0.571,
+        "max_ms": 0.574
+      },
+      "missing_one_zh": {
+        "n": 30,
+        "p50_ms": 7.386,
+        "p95_ms": 8.299,
+        "max_ms": 8.547
+      },
+      "missing_two_en": {
+        "n": 30,
+        "p50_ms": 7.38,
+        "p95_ms": 8.514,
+        "max_ms": 8.59
+      },
+      "sources": {
+        "n": 30,
+        "p50_ms": 10.61,
+        "p95_ms": 11.426,
+        "max_ms": 11.432
+      },
+      "index_progress": {
+        "n": 10,
+        "p50_ms": 10.457,
+        "p95_ms": 10.638,
+        "max_ms": 10.638
+      },
+      "export": {
+        "n": 3,
+        "p50_ms": 34.308,
+        "p95_ms": 37.2,
+        "max_ms": 37.2
+      },
+      "read20": {
+        "n": 30,
+        "p50_ms": 0.319,
+        "p95_ms": 0.331,
+        "max_ms": 0.428
+      },
+      "delete20": {
+        "n": 20,
+        "p50_ms": 1.003,
+        "p95_ms": 1.6,
+        "max_ms": 8.631
+      },
+      "import": {
+        "n": 3,
+        "p50_ms": 1437.588,
+        "p95_ms": 1477.905,
+        "max_ms": 1477.905
+      }
+    },
+    "50000": {
+      "capture": {
+        "n": 40000,
+        "p50_ms": 0.228,
+        "p95_ms": 0.7,
+        "max_ms": 31.338
+      },
+      "dbBytes": 78761984,
+      "reopen": {
+        "n": 20,
+        "p50_ms": 0.497,
+        "p95_ms": 0.645,
+        "max_ms": 0.95
+      },
+      "first50": {
+        "n": 30,
+        "p50_ms": 0.107,
+        "p95_ms": 0.194,
+        "max_ms": 0.296
+      },
+      "last50": {
+        "n": 30,
+        "p50_ms": 1.76,
+        "p95_ms": 2.086,
+        "max_ms": 2.501
+      },
+      "refresh1000": {
+        "n": 30,
+        "p50_ms": 1.631,
+        "p95_ms": 1.809,
+        "max_ms": 1.948
+      },
+      "two_sources": {
+        "n": 30,
+        "p50_ms": 0.142,
+        "p95_ms": 0.175,
+        "max_ms": 0.263
+      },
+      "short_zh": {
+        "n": 30,
+        "p50_ms": 1.166,
+        "p95_ms": 1.269,
+        "max_ms": 1.399
+      },
+      "phrase_zh": {
+        "n": 30,
+        "p50_ms": 1.804,
+        "p95_ms": 1.925,
+        "max_ms": 1.996
+      },
+      "rare": {
+        "n": 30,
+        "p50_ms": 2.894,
+        "p95_ms": 3.496,
+        "max_ms": 3.553
+      },
+      "missing": {
+        "n": 30,
+        "p50_ms": 2.575,
+        "p95_ms": 2.824,
+        "max_ms": 2.871
+      },
+      "missing_one_zh": {
+        "n": 30,
+        "p50_ms": 37.887,
+        "p95_ms": 38.447,
+        "max_ms": 39.3
+      },
+      "missing_two_en": {
+        "n": 30,
+        "p50_ms": 38.096,
+        "p95_ms": 39.479,
+        "max_ms": 39.771
+      },
+      "sources": {
+        "n": 30,
+        "p50_ms": 65.286,
+        "p95_ms": 68.946,
+        "max_ms": 69.196
+      },
+      "index_progress": {
+        "n": 10,
+        "p50_ms": 79.9,
+        "p95_ms": 87.776,
+        "max_ms": 87.776
+      },
+      "export": {
+        "n": 3,
+        "p50_ms": 74.679,
+        "p95_ms": 81.049,
+        "max_ms": 81.049
+      },
+      "read20": {
+        "n": 30,
+        "p50_ms": 0.318,
+        "p95_ms": 0.333,
+        "max_ms": 0.431
+      },
+      "delete20": {
+        "n": 20,
+        "p50_ms": 1.291,
+        "p95_ms": 1.731,
+        "max_ms": 16.583
+      },
+      "import": {
+        "n": 3,
+        "p50_ms": 7330.379,
+        "p95_ms": 8042.437,
+        "max_ms": 8042.437
+      }
+    }
+  },
+  "chromiumMock": {
+    "quick": false,
+    "total": 12000,
+    "issues": [
+      "Visible history anchor changed after refresh"
+    ],
+    "chromium": "159.0.8154.113",
+    "navigationMs": {
+      "first": 146.7,
+      "repeat": {
+        "n": 10,
+        "p50": 25.2,
+        "p95": 44.6,
+        "max": 44.6
+      }
+    },
+    "initial": {
+      "jsHeapMiB": 1.4,
+      "nodesIncludingDetached": 1558,
+      "liveElements": 728,
+      "jsEventListeners": 67,
+      "iconCalls": 26
+    },
+    "pagination": [
+      {
+        "end": 1000,
+        "pageMs": {
+          "n": 19,
+          "p50": 33.4,
+          "p95": 34.6,
+          "max": 34.6
+        },
+        "maxCards": 26,
+        "memory": {
+          "jsHeapMiB": 1.77,
+          "nodesIncludingDetached": 5158,
+          "liveElements": 725,
+          "jsEventListeners": 67,
+          "iconCalls": 78
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0
+        }
+      },
+      {
+        "end": 10000,
+        "pageMs": {
+          "n": 180,
+          "p50": 33.2,
+          "p95": 34.8,
+          "max": 35.2
+        },
+        "maxCards": 26,
+        "memory": {
+          "jsHeapMiB": 4.33,
+          "nodesIncludingDetached": 5164,
+          "liveElements": 728,
+          "jsEventListeners": 67,
+          "iconCalls": 78
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0
+        }
+      },
+      {
+        "end": 12000,
+        "pageMs": {
+          "n": 40,
+          "p50": 33.2,
+          "p95": 34.7,
+          "max": 35.4
+        },
+        "maxCards": 26,
+        "memory": {
+          "jsHeapMiB": 4.84,
+          "nodesIncludingDetached": 5158,
+          "liveElements": 725,
+          "jsEventListeners": 67,
+          "iconCalls": 78
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0
+        }
+      }
+    ],
+    "scroll": {
+      "frameMs": {
+        "n": 120,
+        "p50": 16.7,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "over32ms": 0,
+      "missingCardSamples": 0,
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "maxMs": 0
+      }
+    },
+    "refresh": {
+      "before": 11977,
+      "after": 9993,
+      "refreshMs": 201,
+      "requests": [
+        {
+          "query": "",
+          "offset": 0,
+          "limit": 12000,
+          "end": 10000
+        },
+        {
+          "query": "",
+          "offset": 10000,
+          "limit": null,
+          "end": 10050
+        }
+      ]
+    },
+    "search": {
+      "lastInputToResultMs": {
+        "n": 10,
+        "p50": 178.9,
+        "p95": 181.9,
+        "max": 181.9
+      },
+      "callsPerQuery": {
+        "n": 10,
+        "p50": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "memory": {
+        "jsHeapMiB": 1.95,
+        "nodesIncludingDetached": 24931,
+        "liveElements": 728,
+        "jsEventListeners": 67,
+        "iconCalls": 594
+      },
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "maxMs": 0
+      }
+    },
+    "sourceLists": [
+      {
+        "size": 100,
+        "nodes": 1143,
+        "openSyncMs": {
+          "n": 10,
+          "p50": 12.2,
+          "p95": 24.2,
+          "max": 24.2
+        },
+        "filterSyncMs": {
+          "n": 10,
+          "p50": 2.4,
+          "p95": 2.6,
+          "max": 2.6
+        },
+        "closeSyncMs": {
+          "n": 10,
+          "p50": 2.6,
+          "p95": 3.6,
+          "max": 3.6
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0
+        },
+        "afterClose": {
+          "jsHeapMiB": 2,
+          "nodesIncludingDetached": 24931,
+          "liveElements": 728,
+          "jsEventListeners": 67,
+          "iconCalls": 594
+        }
+      },
+      {
+        "size": 1000,
+        "nodes": 11043,
+        "openSyncMs": {
+          "n": 10,
+          "p50": 78.5,
+          "p95": 84.2,
+          "max": 84.2
+        },
+        "filterSyncMs": {
+          "n": 10,
+          "p50": 8.7,
+          "p95": 9.7,
+          "max": 9.7
+        },
+        "closeSyncMs": {
+          "n": 10,
+          "p50": 4.1,
+          "p95": 4.7,
+          "max": 4.7
+        },
+        "longTasks": {
+          "count": 10,
+          "totalMs": 869,
+          "maxMs": 93
+        },
+        "afterClose": {
+          "jsHeapMiB": 2.11,
+          "nodesIncludingDetached": 24931,
+          "liveElements": 728,
+          "jsEventListeners": 67,
+          "iconCalls": 594
+        }
+      },
+      {
+        "size": 5000,
+        "nodes": 55043,
+        "openSyncMs": {
+          "n": 10,
+          "p50": 381.4,
+          "p95": 403.9,
+          "max": 403.9
+        },
+        "filterSyncMs": {
+          "n": 10,
+          "p50": 37.3,
+          "p95": 44.6,
+          "max": 44.6
+        },
+        "closeSyncMs": {
+          "n": 10,
+          "p50": 10.5,
+          "p95": 14.1,
+          "max": 14.1
+        },
+        "longTasks": {
+          "count": 10,
+          "totalMs": 4129,
+          "maxMs": 445
+        },
+        "afterClose": {
+          "jsHeapMiB": 2.55,
+          "nodesIncludingDetached": 2415,
+          "liveElements": 728,
+          "jsEventListeners": 67,
+          "iconCalls": 594
+        }
+      }
+    ],
+    "afterIconExpiry": {
+      "jsHeapMiB": 2.54,
+      "nodesIncludingDetached": 1559,
+      "liveElements": 728,
+      "jsEventListeners": 67,
+      "iconCalls": 594
+    },
+    "guide": {
+      "baseline": {
+        "jsHeapMiB": 2.83,
+        "nodesIncludingDetached": 1596,
+        "liveElements": 581,
+        "jsEventListeners": 154,
+        "iconCalls": 2
+      },
+      "openFrameMs": {
+        "n": 50,
+        "p50": 16.9,
+        "p95": 18,
+        "max": 18.4
+      },
+      "after": {
+        "jsHeapMiB": 2.92,
+        "nodesIncludingDetached": 1596,
+        "liveElements": 581,
+        "jsEventListeners": 154,
+        "iconCalls": 2
+      },
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "maxMs": 0
+      }
+    }
+  },
+  "chromiumDiagnostics": [
+    {
+      "name": "Enter with automatic paste off",
+      "passed": false,
+      "expected": [
+        [
+          "copy_selection",
+          {
+            "ids": [
+              3,
+              1
+            ]
+          }
+        ]
+      ],
+      "actual": [
+        [
+          "paste_selection",
+          {
+            "ids": [
+              3,
+              1
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Capture after rejected save",
+      "passed": false,
+      "expected": {
+        "checked": true,
+        "stored": true
+      },
+      "actual": {
+        "checked": false,
+        "stored": true
+      }
+    },
+    {
+      "name": "Skip first run after rejected save",
+      "passed": false,
+      "expected": {
+        "autostart": true,
+        "capture": true
+      },
+      "actual": {
+        "autostart": false,
+        "capture": true
+      }
+    },
+    {
+      "name": "First run with WebKitGTK C language",
+      "passed": false,
+      "expected": {
+        "visible": true,
+        "errors": []
+      },
+      "actual": {
+        "visible": false,
+        "errors": [
+          "RangeError: Invalid language tag: C"
+        ]
+      }
+    }
+  ],
+  "linuxX11": [
+    {
+      "toggle_timeouts": [
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 2
+        }
+      ],
+      "first_db_and_login_entry_ms": 168.18,
+      "first_guide_ms": 380.66,
+      "capture_128_bytes": {
+        "n": 30,
+        "p50_ms": 396.27,
+        "p95_ms": 532.22,
+        "max_ms": 538.09
+      },
+      "capture_65536_bytes": {
+        "n": 12,
+        "p50_ms": 420.88,
+        "p95_ms": 511.56,
+        "max_ms": 511.56
+      },
+      "capture_1048576_bytes": {
+        "n": 4,
+        "p50_ms": 1438.85,
+        "p95_ms": 1576.47,
+        "max_ms": 1576.47
+      },
+      "count": 46,
+      "hidden": {
+        "parent_rss_mib": 177.543,
+        "tree_pss_mib": 259.605,
+        "processes": 3,
+        "idle_cpu_pct_one_core": 0.17
+      },
+      "initial_reopen_ms": 45.63525100820698,
+      "visible": {
+        "parent_rss_mib": 178.859,
+        "tree_pss_mib": 260.312,
+        "processes": 3,
+        "idle_cpu_pct_one_core": 0.5
+      },
+      "show": {
+        "n": 25,
+        "p50_ms": 46.6,
+        "p95_ms": 82.7,
+        "max_ms": 85.74
+      },
+      "hide": {
+        "n": 20,
+        "p50_ms": 61.24,
+        "p95_ms": 69.07,
+        "max_ms": 72.55
+      },
+      "after_5_15_25": [
+        {
+          "parent_rss_mib": 179.023,
+          "tree_pss_mib": 260.309,
+          "processes": 3,
+          "cpu_s": 1.5
+        },
+        {
+          "parent_rss_mib": 179.066,
+          "tree_pss_mib": 260.363,
+          "processes": 3,
+          "cpu_s": 1.8
+        },
+        {
+          "parent_rss_mib": 179.133,
+          "tree_pss_mib": 260.48,
+          "processes": 3,
+          "cpu_s": 2.11
+        }
+      ],
+      "hidden_after_cycles": {
+        "parent_rss_mib": 178.98,
+        "tree_pss_mib": 259.766,
+        "processes": 3,
+        "idle_cpu_pct_one_core": 0.0
+      },
+      "restart_warm_cache": {
+        "n": 6,
+        "p50_ms": 286.03,
+        "p95_ms": 367.91,
+        "max_ms": 367.91
+      },
+      "burst": {
+        "600": {
+          "mean_interval_ms": 599.8,
+          "sent": 10,
+          "persisted": 9,
+          "indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "250": {
+          "mean_interval_ms": 250.0,
+          "sent": 10,
+          "persisted": 9,
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "100": {
+          "mean_interval_ms": 100.9,
+          "sent": 10,
+          "persisted": 4,
+          "indices": [
+            1,
+            5,
+            8,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "toggle_timeouts": [
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        },
+        {
+          "show": false,
+          "focused_before": true,
+          "visible_after": true,
+          "attempt": 1
+        }
+      ],
+      "first_db_and_login_entry_ms": 133.96,
+      "first_guide_ms": 356.15,
+      "capture_128_bytes": {
+        "n": 30,
+        "p50_ms": 400.75,
+        "p95_ms": 500.6,
+        "max_ms": 541.58
+      },
+      "capture_65536_bytes": {
+        "n": 12,
+        "p50_ms": 420.12,
+        "p95_ms": 538.27,
+        "max_ms": 538.27
+      },
+      "capture_1048576_bytes": {
+        "n": 4,
+        "p50_ms": 1469.18,
+        "p95_ms": 1624.31,
+        "max_ms": 1624.31
+      },
+      "count": 46,
+      "hidden": {
+        "parent_rss_mib": 175.848,
+        "tree_pss_mib": 257.938,
+        "processes": 3,
+        "idle_cpu_pct_one_core": 0.33
+      },
+      "initial_reopen_ms": 61.12480700539891,
+      "visible": {
+        "parent_rss_mib": 178.449,
+        "tree_pss_mib": 259.526,
+        "processes": 3,
+        "idle_cpu_pct_one_core": 0.33
+      },
+      "show": {
+        "n": 25,
+        "p50_ms": 44.17,
+        "p95_ms": 77.64,
+        "max_ms": 79.52
+      },
+      "hide": {
+        "n": 20,
+        "p50_ms": 58.3,
+        "p95_ms": 69.09,
+        "max_ms": 69.18
+      },
+      "after_5_15_25": [
+        {
+          "parent_rss_mib": 179.027,
+          "tree_pss_mib": 259.798,
+          "processes": 3,
+          "cpu_s": 1.41
+        },
+        {
+          "parent_rss_mib": 179.074,
+          "tree_pss_mib": 261.544,
+          "processes": 3,
+          "cpu_s": 1.74
+        },
+        {
+          "parent_rss_mib": 179.102,
+          "tree_pss_mib": 261.087,
+          "processes": 3,
+          "cpu_s": 2.04
+        }
+      ],
+      "hidden_after_cycles": {
+        "parent_rss_mib": 175.57,
+        "tree_pss_mib": 250.165,
+        "processes": 3,
+        "idle_cpu_pct_one_core": 0.0
+      },
+      "restart_warm_cache": {
+        "n": 6,
+        "p50_ms": 300.67,
+        "p95_ms": 341.47,
+        "max_ms": 341.47
+      },
+      "burst": {
+        "600": {
+          "mean_interval_ms": 600.4,
+          "sent": 10,
+          "persisted": 9,
+          "indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "250": {
+          "mean_interval_ms": 250.0,
+          "sent": 10,
+          "persisted": 7,
+          "indices": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        "100": {
+          "mean_interval_ms": 100.3,
+          "sent": 10,
+          "persisted": 4,
+          "indices": [
+            1,
+            3,
+            7,
+            9
+          ]
+        }
+      }
+    }
+  ],
+  "linuxDiagnostics": [
+    "FAIL Ctrl+Enter opened the panel. Saved shortcut was Control+Enter",
+    "FAIL autoPaste=false but Enter wrote to the editor: blue-berry,red-apple"
+  ],
+  "linuxInjectedCaptureFailure": "1|test-after-capture-disabled",
+  "linuxInjectedGuideFailure": [
+    "login on, before",
+    "login off, after",
+    "0",
+    "capture-after-rejection"
+  ],
+  "webkitLocaleProbes": {
+    "C.UTF-8": {
+      "navigator": "C",
+      "languages": [
+        "C"
+      ],
+      "displayNames": "RangeError: invalid language tag: C",
+      "locale": "RangeError: invalid language tag"
+    },
+    "C": {
+      "navigator": "en-US",
+      "languages": [
+        "en-US"
+      ],
+      "displayNames": true,
+      "locale": true
+    },
+    "en_US.UTF-8": {
+      "navigator": "en-US",
+      "languages": [
+        "en-US"
+      ],
+      "displayNames": true,
+      "locale": true
+    },
+    "zh_CN.UTF-8": {
+      "navigator": "en-US",
+      "languages": [
+        "en-US"
+      ],
+      "displayNames": true,
+      "locale": true
+    }
+  },
+  "chromiumRepeat": {
+    "quick": false,
+    "total": 12000,
+    "issues": [
+      "Visible history anchor changed after refresh"
+    ],
+    "chromium": "159.0.8154.113",
+    "navigationMs": {
+      "first": 151.4,
+      "repeat": {
+        "n": 10,
+        "p50": 29,
+        "p95": 43.4,
+        "max": 43.4
+      }
+    },
+    "initial": {
+      "jsHeapMiB": 1.4,
+      "nodesIncludingDetached": 1558,
+      "liveElements": 728,
+      "jsEventListeners": 67,
+      "iconCalls": 26
+    },
+    "pagination": [
+      {
+        "end": 1000,
+        "pageMs": {
+          "n": 19,
+          "p50": 33.1,
+          "p95": 35.1,
+          "max": 35.1
+        },
+        "maxCards": 26,
+        "memory": {
+          "jsHeapMiB": 1.77,
+          "nodesIncludingDetached": 5158,
+          "liveElements": 725,
+          "jsEventListeners": 67,
+          "iconCalls": 78
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0
+        }
+      },
+      {
+        "end": 10000,
+        "pageMs": {
+          "n": 180,
+          "p50": 33.3,
+          "p95": 34.6,
+          "max": 35.2
+        },
+        "maxCards": 26,
+        "memory": {
+          "jsHeapMiB": 4.33,
+          "nodesIncludingDetached": 5164,
+          "liveElements": 728,
+          "jsEventListeners": 67,
+          "iconCalls": 78
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0
+        }
+      },
+      {
+        "end": 12000,
+        "pageMs": {
+          "n": 40,
+          "p50": 33.3,
+          "p95": 34.5,
+          "max": 34.9
+        },
+        "maxCards": 26,
+        "memory": {
+          "jsHeapMiB": 4.84,
+          "nodesIncludingDetached": 5158,
+          "liveElements": 725,
+          "jsEventListeners": 67,
+          "iconCalls": 78
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0
+        }
+      }
+    ],
+    "scroll": {
+      "frameMs": {
+        "n": 120,
+        "p50": 16.7,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "over32ms": 0,
+      "missingCardSamples": 0,
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "maxMs": 0
+      }
+    },
+    "refresh": {
+      "before": 11977,
+      "after": 9993,
+      "refreshMs": 201,
+      "requests": [
+        {
+          "query": "",
+          "offset": 0,
+          "limit": 12000,
+          "end": 10000
+        },
+        {
+          "query": "",
+          "offset": 10000,
+          "limit": null,
+          "end": 10050
+        }
+      ]
+    },
+    "search": {
+      "lastInputToResultMs": {
+        "n": 10,
+        "p50": 181.2,
+        "p95": 181.8,
+        "max": 181.8
+      },
+      "callsPerQuery": {
+        "n": 10,
+        "p50": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "memory": {
+        "jsHeapMiB": 1.95,
+        "nodesIncludingDetached": 24931,
+        "liveElements": 728,
+        "jsEventListeners": 67,
+        "iconCalls": 594
+      },
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "maxMs": 0
+      }
+    },
+    "sourceLists": [
+      {
+        "size": 100,
+        "nodes": 1143,
+        "openSyncMs": {
+          "n": 10,
+          "p50": 10.6,
+          "p95": 17.6,
+          "max": 17.6
+        },
+        "filterSyncMs": {
+          "n": 10,
+          "p50": 2.1,
+          "p95": 2.3,
+          "max": 2.3
+        },
+        "closeSyncMs": {
+          "n": 10,
+          "p50": 2.5,
+          "p95": 3.2,
+          "max": 3.2
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0
+        },
+        "afterClose": {
+          "jsHeapMiB": 2,
+          "nodesIncludingDetached": 24931,
+          "liveElements": 728,
+          "jsEventListeners": 67,
+          "iconCalls": 594
+        }
+      },
+      {
+        "size": 1000,
+        "nodes": 11043,
+        "openSyncMs": {
+          "n": 10,
+          "p50": 72.7,
+          "p95": 78.1,
+          "max": 78.1
+        },
+        "filterSyncMs": {
+          "n": 10,
+          "p50": 8,
+          "p95": 9.2,
+          "max": 9.2
+        },
+        "closeSyncMs": {
+          "n": 10,
+          "p50": 3.7,
+          "p95": 4.3,
+          "max": 4.3
+        },
+        "longTasks": {
+          "count": 10,
+          "totalMs": 806,
+          "maxMs": 87
+        },
+        "afterClose": {
+          "jsHeapMiB": 2.11,
+          "nodesIncludingDetached": 24931,
+          "liveElements": 728,
+          "jsEventListeners": 67,
+          "iconCalls": 594
+        }
+      },
+      {
+        "size": 5000,
+        "nodes": 55043,
+        "openSyncMs": {
+          "n": 10,
+          "p50": 359,
+          "p95": 395.1,
+          "max": 395.1
+        },
+        "filterSyncMs": {
+          "n": 10,
+          "p50": 35.4,
+          "p95": 39.3,
+          "max": 39.3
+        },
+        "closeSyncMs": {
+          "n": 10,
+          "p50": 9.4,
+          "p95": 12.4,
+          "max": 12.4
+        },
+        "longTasks": {
+          "count": 10,
+          "totalMs": 3987,
+          "maxMs": 428
+        },
+        "afterClose": {
+          "jsHeapMiB": 2.56,
+          "nodesIncludingDetached": 5733,
+          "liveElements": 728,
+          "jsEventListeners": 67,
+          "iconCalls": 594
+        }
+      }
+    ],
+    "afterIconExpiry": {
+      "jsHeapMiB": 2.54,
+      "nodesIncludingDetached": 1559,
+      "liveElements": 728,
+      "jsEventListeners": 67,
+      "iconCalls": 594
+    },
+    "guide": {
+      "baseline": {
+        "jsHeapMiB": 2.83,
+        "nodesIncludingDetached": 1596,
+        "liveElements": 581,
+        "jsEventListeners": 154,
+        "iconCalls": 2
+      },
+      "openFrameMs": {
+        "n": 50,
+        "p50": 16.8,
+        "p95": 18.1,
+        "max": 18.3
+      },
+      "after": {
+        "jsHeapMiB": 2.92,
+        "nodesIncludingDetached": 1596,
+        "liveElements": 581,
+        "jsEventListeners": 154,
+        "iconCalls": 2
+      },
+      "longTasks": {
+        "count": 0,
+        "totalMs": 0,
+        "maxMs": 0
+      }
+    }
+  },
+  "linuxEmptyHistoryToggleProbe": {
+    "toggle_timeouts": [
+      {
+        "show": false,
+        "focused_before": true,
+        "visible_after": true,
+        "attempt": 1
+      },
+      {
+        "show": false,
+        "focused_before": true,
+        "visible_after": true,
+        "attempt": 2
+      },
+      {
+        "show": false,
+        "focused_before": true,
+        "visible_after": true,
+        "attempt": 3
+      }
+    ],
+    "first_db_and_login_entry_ms": 129.44,
+    "first_guide_ms": 357.7,
+    "8": {
+      "hide": {
+        "n": 20,
+        "p50_ms": 55.71,
+        "p95_ms": 69.94,
+        "max_ms": 71.53
+      },
+      "show": {
+        "n": 20,
+        "p50_ms": 43.99,
+        "p95_ms": 77.94,
+        "max_ms": 81.66
+      },
+      "failures": []
+    },
+    "stoppedDuringDelayMs": 40
+  }
+}

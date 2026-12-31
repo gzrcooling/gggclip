@@ -1,0 +1,13 @@
+{
+  "identifier": "desktop-pin",
+  "description": "Draggable desktop clips and updates for their own windows",
+  "windows": ["desktop-pin-*"],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-start-dragging",
+    "core:menu:allow-new",
+    "core:menu:allow-popup",
+    "core:resources:allow-close"
+  ]
+}

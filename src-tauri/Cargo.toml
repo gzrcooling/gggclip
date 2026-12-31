@@ -1,0 +1,71 @@
+[package]
+name = "gggclip"
+version = "1.0.3"
+edition = "2024"
+license = "GPL-3.0-only"
+description = "Local-first desktop clipboard history"
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+anyhow = "1"
+auto-launch = "0.6.1"
+base64 = "0.22"
+clipboard-rs = { version = "0.3.6", features = ["wayland"] }
+futures-util = "0.3"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "tiff", "gif", "webp", "bmp", "ico"] }
+if-addrs = "0.14"
+open = "5"
+png = "0.18"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rusqlite = { version = "0.37", features = ["bundled", "functions", "hooks"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-window-state = "2"
+tempfile = "3"
+tokio = { version = "1", features = ["fs", "io-util", "net", "sync", "time", "macros"] }
+tokio-util = { version = "0.7", features = ["io", "rt"] }
+unicode-normalization = "0.1"
+url = "2"
+uuid = { version = "1", features = ["v4"] }
+encoding_rs = "0.8"
+dom_query = "0.30"
+same-file = "1"
+unicode-segmentation = "1"
+httpdate = "1"
+httparse = "1"
+mime_guess = "2"
+socket2 = "0.6"
+
+[target.'cfg(not(target_os = "macos"))'.dependencies]
+enigo = "0.6"
+resvg = { version = "0.51.0", default-features = false }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-core-graphics = { version = "0.3", default-features = false, features = ["CGEventSource", "CGEventTypes"] }
+keyring = { version = "3.6.3", features = ["apple-native"] }
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false, features = ["NSWorkspace", "NSPasteboard", "NSRunningApplication", "NSWindow", "NSButton", "NSImage", "NSView", "NSScreen", "NSGraphics", "NSEvent", "NSDragging", "NSDraggingItem", "NSDraggingSession", "NSPasteboardItem", "NSResponder", "NSGraphicsContext"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "block2", "NSString", "NSArray", "NSBundle", "NSData", "NSEnumerator", "NSLocale", "NSURL"] }
+objc2-vision = { version = "0.3", default-features = false, features = ["std", "VNObservation", "VNRecognizeTextRequest", "VNRequest", "VNRequestHandler", "VNClassifyImageRequest", "VNTypes"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+keyring = { version = "3.6.3", features = ["windows-native"] }
+windows = { version = "0.61.3", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_DataExchange", "Win32_System_Memory", "Win32_System_Ole", "Win32_UI_Shell", "Win32_UI_Shell_Common"] }
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Storage_FileSystem", "Win32_System_DataExchange", "Win32_UI_WindowsAndMessaging", "Win32_System_Threading", "Win32_System_LibraryLoader", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_Graphics_Gdi"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+keyring = { version = "3.6.3", features = ["sync-secret-service", "crypto-rust"] }
+gtk = "0.19"
+raw-window-handle = "0.6"
+x11rb = { version="0.13", features= ["xinput", "xfixes"] }

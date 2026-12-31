@@ -1,0 +1,6 @@
+{
+  "identifier": "settings",
+  "description": "Confirm cloud analysis and index rebuilds in the settings window",
+  "windows": ["settings"],
+  "permissions": ["dialog:allow-message"]
+}

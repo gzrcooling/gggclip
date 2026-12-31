@@ -1,0 +1,14 @@
+/* Keep the history card itself unmodified, including its hover, current,
+   type, source, thumbnail, metadata and dark-mode styles. */
+body[data-pane="desktop-pin"], body[data-pane="desktop-pin"] #app { background: transparent; }
+#pin-paste { user-select: none; -webkit-user-select: none; -webkit-user-drag: none; }
+#pin-paste img { -webkit-user-drag: none; }
+#pin-paste:active { cursor: grabbing; }
+#pin-paste.exporting { opacity: .35; }
+#pin-paste .selection-order { pointer-events: none; }
+#pin-status {
+  position: fixed; bottom: 5px; right: 6px; max-width: calc(100% - 12px);
+  padding: 3px 7px; border-radius: 7px; color: var(--accent); background: var(--accent-wash);
+  font-size: 11px; line-height: 15px; pointer-events: none; overflow-wrap: anywhere;
+}
+#pin-status.error { color: var(--danger); background: var(--warning-bg); }

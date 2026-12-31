@@ -1,0 +1,152 @@
+/* Match the settings window's paper surfaces and keep the actions reachable
+   when larger text or translated shortcut labels make a page scroll. */
+.guide-covered { visibility: hidden; }
+#guide {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: var(--canvas);
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  line-height: 1.45;
+  --guide-pad: clamp(12px, 3vw, 18px);
+}
+#guide > header, #guide > footer, #guide > ol {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  padding: 10px var(--guide-pad);
+  background: var(--paper);
+}
+#guide > header { padding-block: 7px; }
+#guide > header strong { font-size: 15px; font-weight: 650; }
+#guide > header > span { color: var(--muted); font-size: 12px; }
+#guide #guide-manual { margin-inline-start: auto; gap: 5px; }
+#guide #guide-skip, #guide #guide-manual { color: var(--accent); }
+#guide #guide-manual:hover { background: var(--field); }
+#guide > ol {
+  list-style: none;
+  margin: 0;
+  padding-top: 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+#guide > ol li {
+  display: flex;
+  align-items: center;
+  color: var(--muted);
+  gap: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+#guide > ol li:not(:last-child) { flex: 1; }
+#guide > ol li:not(:last-child)::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+  margin-left: 3px;
+}
+#guide > ol button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: inherit;
+  padding: 2px;
+  color: inherit;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+}
+#guide > ol button:hover { color: var(--accent); background: var(--field); }
+#guide > ol li span {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 21px;
+  height: 21px;
+  background: var(--field);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+}
+#guide > ol button[aria-current] { color: var(--accent); font-weight: 650; }
+#guide > ol button[aria-current] span { color: var(--button-ink); background: var(--accent); }
+#guide > ol .done span { background: var(--active); color: var(--accent); }
+#guide > ol .done::after { background: var(--card-hover-border); }
+#guide-step {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+#guide-step > section {
+  max-width: 650px;
+  padding: 10px var(--guide-pad);
+  margin: 0 auto;
+  overflow-wrap: anywhere;
+  display: grid;
+  gap: 8px;
+  grid-template-columns: minmax(0, 1fr);
+}
+#guide-step h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+#guide .settings-section { gap: 4px; padding: 9px 14px; }
+#guide p.muted { font-size: 11px; line-height: 1.45; }
+#guide-shortcuts, #guide-access { display: contents; }
+#guide .shortcut-row output { overflow-wrap: anywhere; min-width: 0; }
+#guide .shortcut-actions { min-width: 0; }
+#guide .mouse-presets { flex-wrap: wrap; justify-content: end; }
+.guide-tip { display: flex; gap: 10px; align-items: flex-start; }
+.guide-tip > svg {
+  width: 29px;
+  height: 29px;
+  padding: 6px;
+  border-radius: 8px;
+  background: var(--active);
+  color: var(--accent);
+}
+.guide-tip strong { font-weight: 600; }
+.guide-tip p { margin-top: 3px; color: var(--muted); font-size: 12px; }
+#guide-error { padding: 8px var(--guide-pad); color: var(--warning-ink); background: var(--warning-bg); font-size: 12px; overflow-wrap: anywhere; }
+#guide-error:empty { display: none; }
+#guide > footer { padding-block: 8px; border-top: 1px solid var(--line); }
+#guide > footer span { flex: 1; color: var(--muted); font-size: 11px; line-height: 1.4; }
+#guide > footer button { min-width: 68px; height: 30px; }
+#guide-scroll:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-radius: 7px;
+  color: var(--accent);
+  background: transparent;
+  border: 0;
+  font-size: 12px;
+  white-space: nowrap;
+}
+#guide-scroll b { font-weight: 500; }
+#guide-scroll:hover { background: var(--active); }
+#guide-scroll svg { width: 14px; height: 14px; }
+#guide-scroll.up svg { transform: rotate(180deg); }
+@media (max-height: 450px) {
+  #guide > header { padding-block: 4px; }
+  #guide > footer { padding-block: 5px; }
+  #guide-step > section { padding-top: 6px; }
+}
+@media (max-width: 419px) {
+  #guide > ol, #guide > ol li { gap: 4px; }
+  #guide > ol li { font-size: 11px; }
+  #guide > ol li span { width: 18px; height: 18px; }
+  #guide > footer button { min-width: 56px; }
+  #guide .settings-section { padding: 10px 12px; }
+  #guide-step .setting-row { flex-wrap: wrap; gap: 4px; }
+}

@@ -1,0 +1,54 @@
+/* Keep the entire card above both the rail and the overflow menu.
+   Pointer hit testing still goes through to the actual drop target. */
+.cards .card, .category-rail, .filter-row, .history.filing { -webkit-user-select: none; user-select: none; }
+.history.filing { overflow: hidden; }
+.cards .card[draggable="false"] { -webkit-user-drag: none; }
+.history.drag-multiple .card.selected, .card.drag-source { opacity: .32; border-color: var(--line-strong); }
+.drag-layer {
+  position: fixed; top: 0; left: 0; z-index: 9; pointer-events: none;
+  will-change: transform; user-select: none; -webkit-user-select: none;
+}
+.drag-layer * { pointer-events: none; }
+.drag-count { position: absolute; z-index: 1; }
+.drag-grip { position: relative; will-change: transform; transform-origin: top left; }
+.card.drag-card { margin: 0; transition: none; box-shadow: var(--shadow); }
+.card.drag-sheet {
+  position: absolute; inset: 0; margin: 0; border: 1px solid var(--control-border);
+  background: var(--paper); box-shadow: 0 2px 6px #192e5324;
+}
+.drag-grip:has(.drag-sheet) > .drag-card { box-shadow: 0 3px 9px #192e5330; }
+.card.drag-card.compact { box-shadow: 0 4px 10px #192e5320, 0 10px 28px #192e5329; }
+@media (prefers-reduced-motion: no-preference) {
+  .drag-grip { transition: transform 125ms cubic-bezier(.2,.8,.3,1); }
+}
+body:has(.category-rail.filing) :where(.workspace, .workspace *) { cursor: grabbing; }
+.category-rail.filing .drag-target, .category-rail.filing .drag-target *, .category-drop-menu .drag-target, .category-drop-menu .drag-target * { cursor: copy; }
+.category-rail.filing .nav-action { transition: none; }
+.category-rail.filing .nav-row:not(.drag-target, .active) .nav-action:hover { background: transparent; }
+.nav-row.drag-target .nav-action, .category-drop-menu .choice-option.drag-target {
+  background: var(--active); color: var(--accent); outline: 2px solid var(--accent); outline-offset: -2px; transition: none;
+}
+.choice-trigger.category-more.drag-open, .category-rail button.category-saved {
+  background: var(--active); color: var(--accent);
+}
+.choice-trigger.category-more.drag-open > svg { transform: rotate(180deg); }
+.category-drop-menu .choice-option.drag-target svg { color: inherit; }
+.category-drop-menu .choice-option { min-height: 31px; }
+.category-notice {
+  display: flex; align-items: center; gap: 6px; padding: 8px 11px; pointer-events: none;
+  font-size: 12px; font-weight: 500; max-width: min(320px, calc(100vw - 16px)); overflow-wrap: anywhere;
+}
+.category-notice svg { color: var(--accent); width: 15px; height: 15px; stroke-width: 2.5; }
+@media (prefers-reduced-motion: no-preference) {
+  .category-notice { animation: category-confirm 1.7s ease-out both; }
+  .category-rail button.category-saved { animation: category-ring .55s ease-out; }
+}
+@keyframes category-confirm {
+  from { opacity: 0; transform: translateY(-3px); }
+  8%, 88% { opacity: 1; transform: none; }
+  to { opacity: 0; }
+}
+@keyframes category-ring {
+  from { box-shadow: inset 0 0 0 2px var(--accent); }
+  to { box-shadow: inset 0 0 0 0 transparent; }
+}

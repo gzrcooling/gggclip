@@ -1,0 +1,6 @@
+{
+  "identifier": "selection",
+  "description": "Confirm deletion of selected clips",
+  "windows": ["main", "desktop-pin-*"],
+  "permissions": ["dialog:allow-message"]
+}

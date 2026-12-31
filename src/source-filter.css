@@ -1,0 +1,27 @@
+/* Reserve the same toolbar space for one long name or many apps. */
+#source-control { width: 106px; flex: none; white-space: nowrap; padding-inline: 6px; gap: 4px; }
+#source-control.many-sources > svg:first-child { display: none; }
+#source-control.many-sources > span { text-align: center; }
+#source-control > span { flex: 1; min-width: 0; text-align: left; }
+#source-control > span:not(.source-app) { display: block; }
+#source-control > .source-app :is(svg,img) { width: 13px; height: 13px; }
+:lang(en) #source-control { width: 124px; }
+.source-filter { display: grid; gap: 8px; grid-template-columns: minmax(0,1fr); min-width: 0; }
+.source-filter .filter-title small { color: var(--muted); font-weight: 400; font-size: 11px; }
+.source-filter .source-done { width: auto; margin-left: auto; font-weight: 600; color: var(--accent); }
+.source-filter .source-search { width: 100%; min-width: 0; font-size: 12px; }
+.source-filter .source-search .icon-button { justify-content: center; }
+.source-filter .source-options {
+  max-height: min(230px, max(56px, calc(var(--panel-space, 100vh) - 176px)));
+  overscroll-behavior: contain; align-content: start; overflow-x: hidden;
+}
+.source-filter .filter-option:not([data-option=""]) .filter-check {
+  visibility: visible; width: 14px; height: 14px; flex: none;
+  border: 1px solid var(--line-strong); border-radius: 4px; color: transparent;
+}
+.source-filter .filter-option.chosen:not([data-option=""]) .filter-check {
+  color: var(--button-ink); background: var(--accent); border-color: var(--accent);
+}
+.source-filter .filter-check svg { width: 12px; height: 12px; }
+.source-filter .source-window { position: relative; min-width: 0; overflow-anchor: none; }
+.source-filter .source-window > [role="listitem"] { position: absolute; inset-inline: 0; }
