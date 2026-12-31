@@ -1526,10 +1526,12 @@ let middlePress: { id: number; x: number; y: number } | undefined;
 const plainMiddle = (e: MouseEvent) => e.button === 1 && !e.altKey && !e.ctrlKey && !e.shiftKey && !e.metaKey;
 cardList.addEventListener("mousedown", (event) => {
   middlePress = undefined;
-  if (!plainMiddle(event)) return;
+  if (event.button !== 1) return;
   const card = (event.target as Element).closest<HTMLElement>("[data-clip]");
   if (!card) return;
+  // Even Shift+middle can start Windows autoscroll and consume the next press.
   event.preventDefault();
+  if (!plainMiddle(event)) return;
   const id = Number(card.dataset.clip);
   if (currentResult(id)) middlePress = { id, x: event.clientX, y: event.clientY };
 });

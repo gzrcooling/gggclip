@@ -184,8 +184,9 @@ export async function initializeDesktopPin() {
       return;
     }
     if (e.button !== 0 || multiClick(e)) firstClick = false;
-    if (e.button !== 0 && !plainMiddle(e)) return;
+    if (e.button !== 0 && e.button !== 1) return;
     e.preventDefault();
+    if (e.button === 1 && !plainMiddle(e)) return;
     const rect = card.getBoundingClientRect();
     down = {
       button: e.button,

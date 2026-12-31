@@ -571,8 +571,10 @@ async function runChecks(page) {
   assert.equal(await count("clip_action"), 4);
   // On a narrow panel the available space beside More can be less than
   // half a card. No part of the miniature should cross the menu's edge.
+  // The overflow boundary depends on the host's fonts and glyph widths.
+  const wideOptions = await q("#category-more option").count();
   await page.setViewportSize({ width: 360, height: 660 });
-  await q('#category-more option[value="3"]').waitFor({ state: "attached" });
+  await page.waitForFunction(n => document.querySelectorAll("#category-more option").length > n, wideOptions);
   await startDrag(3);
   await to("#category-more-trigger");
   await to(menu + ' [data-category="9"]');
@@ -581,7 +583,7 @@ async function runChecks(page) {
   await page.keyboard.press("Escape");
   await page.mouse.up();
   await page.setViewportSize({ width: 564, height: 660 });
-  await q('[data-scope="5"]').waitFor();
+  await page.waitForFunction(n => document.querySelectorAll("#category-more option").length === n, wideOptions);
   // A local drag uses the entire rendered card, including a loaded file
   // preview, and keeps its original grab offset down to the CSS pixel.
   const file = q("#clip-4");
@@ -1024,7 +1026,16 @@ async function runChecks(page) {
   assert.ok((await q("#cards .card").count()) < 36);
   await shot("history");
   assert.equal(await q("#recall-pins").isVisible(), false);
-  await q("#clip-1 .card-text").click({ button: "middle", modifiers: ["Shift"] });
+  const modifiedMiddleClick = async (target) => {
+    await page.evaluate(() => {
+      window.addEventListener("mousedown", event => {
+        window.blockedAutoScroll = event.button === 1 && event.shiftKey && event.defaultPrevented;
+      }, { once: true });
+    });
+    await target.click({ button: "middle", modifiers: ["Shift"] });
+    assert.equal(await page.evaluate(() => window.blockedAutoScroll), true, "Block browser autoscroll before the next click");
+  };
+  await modifiedMiddleClick(q("#clip-1 .card-text"));
   assert.equal(await count("pin_to_desktop"), 0);
   await q("#clip-1 .card-text").click({ button: "middle" });
   await q("#clip-1 .on-desktop").waitFor();
@@ -1558,7 +1569,7 @@ async function runChecks(page) {
   await refreshPin({ kind: "file", preview: "样本.txt", filePath: "/test/样本.txt" });
   await page.getByText("测试文件正文").waitFor();
   assert.deepEqual(await last("file_preview"), { id: 2, card: true });
-  await q("#pin-paste").click({ button: "middle", modifiers: ["Shift"] });
+  await modifiedMiddleClick(q("#pin-paste"));
   assert.equal(await count("close_desktop_pin"), 0);
   await q("#pin-paste .card-text").click({ button: "middle" });
   assert.deepEqual(await last("close_desktop_pin"), {});
