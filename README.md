@@ -1,6 +1,6 @@
 # GGGclip
 
-面向 macOS、Windows 和 Linux 的本地剪贴板管理器，功能参考 PasteDepot。Rust 处理系统剪贴板、SQLite、搜索、文件共享和智能索引。历史面板使用 Tauri 2、TypeScript 和系统 WebView，沿用 PasteDepot 的顶部工具栏、分类栏、蓝灰色卡片和独立辅助窗口。
+面向 macOS、Windows 和 Linux 的本地剪贴板管理器，功能参考 PasteDepot（也由作者开发，只支持mac跟windows，但是后续维护功能对齐太费力才重构为此项目）。Rust 处理系统剪贴板、SQLite、搜索、文件共享和智能索引。历史面板使用 Tauri 2、TypeScript 和系统 WebView，沿用 PasteDepot 的顶部工具栏、分类栏、蓝灰色卡片和独立辅助窗口。
 
 [下载 GGGclip 1.0.3](https://github.com/gzrcooling/gggclip/releases/tag/v1.0.3) · [从源码构建](#开发和打包) · [开源许可](#开源许可)
 
